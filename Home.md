@@ -1,3 +1,4 @@
+![Text Editor Bold](yashj302/Texditor-CSharp/Screenshot(30).png)
 Welcome to the Texditor-CSharp
 This is simply to guide you through project.
 This is Csharp application either you need visual community or express or any other IDE supporting C#.
